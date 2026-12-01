@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "operations": {
+    "Status": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Show project, tool, and virtual-environment status." },
+    "Diagnostics": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Inspect Windows, identity, integrity, Python, Git, Docker, disk, directories, and ports." },
+    "Test": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Run the project unittest suite with the project virtual environment." },
+    "ValidateDataset": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Run only the dataset validation tests." },
+    "PipCheck": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Check Python dependency consistency without installing anything." },
+    "DockerCheck": { "category": "A", "implemented": true, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Check Docker client, server, context, containers, and images (read-only)." },
+    "DockerLogs": { "category": "A", "implemented": true, "requiresDocker": true, "requiresGit": false, "supportsContainer": true, "description": "Read tail logs from a runner-owned container only." },
+    "ObscuraInspect": { "category": "A", "implemented": true, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Inspect the local Obscura image and verify its digest, OS, and architecture." },
+    "Report": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Summarize recent runner reports." },
+    "GitStatus": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Show git status for the project root." },
+    "GitDiff": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Show the unstaged diff for the project root." },
+    "GitLog": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Show the last 20 commits." },
+    "GitBranch": { "category": "A", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Show the current branch." },
+    "Train": { "category": "B", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Retrain the models with the project dataset and overwrite artifacts." },
+    "Streamlit": { "category": "B", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Start the local Streamlit app on 127.0.0.1:8501." },
+    "InstallRequirements": { "category": "B", "implemented": true, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Install Python requirements into the project virtual environment." },
+    "ObscuraPull": { "category": "B", "implemented": true, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Pull the pinned Obscura image, verify it, and tag it locally." },
+    "BrowserSmoke": { "category": "B", "implemented": true, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Run the seven-case controlled Obscura browser smoke test." },
+    "GitFetch": { "category": "B", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Fetch remote Git refs without changing the working tree." },
+    "GitPull": { "category": "B", "implemented": true, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Fast-forward pull only, and only from a clean working tree." },
+    "DockerPrivileged": { "category": "C", "implemented": false, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: privileged containers." },
+    "DockerHostNetwork": { "category": "C", "implemented": false, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: Docker host networking." },
+    "DockerSocketMount": { "category": "C", "implemented": false, "requiresDocker": true, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: Docker socket mounts." },
+    "DeleteProject": { "category": "C", "implemented": false, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: deleting project directories." },
+    "GitResetHard": { "category": "C", "implemented": false, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Prohibited: destructive Git reset." },
+    "GitPushForce": { "category": "C", "implemented": false, "requiresDocker": false, "requiresGit": true, "supportsContainer": false, "description": "Prohibited: force-pushing Git history." },
+    "SecurityModify": { "category": "C", "implemented": false, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: Windows security or firewall changes." },
+    "AdminShell": { "category": "C", "implemented": false, "requiresDocker": false, "requiresGit": false, "supportsContainer": false, "description": "Prohibited: arbitrary administrator command execution." }
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/urls.csv
+data/phishing_site_urls.csv
+data/feedback.jsonl
+*.jsonl
+.test_tmp*/
+pip-*
+streamlit_run.log

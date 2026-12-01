@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "projectRootRelative": "..\\..",
+  "appDirectoryRelative": "phishguard-ai-main",
+  "pythonRelative": "phishguard-ai-main\\.venv\\Scripts\\python.exe",
+  "gitExecutable": "C:\\Program Files\\Git\\cmd\\git.exe",
+  "dockerExecutable": "C:\\Users\\gurja\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe",
+  "timeouts": {
+    "Status": 15,
+    "Diagnostics": 300,
+    "Test": 900,
+    "ValidateDataset": 600,
+    "PipCheck": 120,
+    "DockerCheck": 60,
+    "DockerLogs": 30,
+    "ObscuraInspect": 60,
+    "ObscuraPull": 600,
+    "BrowserSmoke": 600,
+    "Train": 1800,
+    "Streamlit": 300,
+    "InstallRequirements": 600,
+    "GitStatus": 30,
+    "GitDiff": 30,
+    "GitLog": 30,
+    "GitBranch": 30,
+    "GitFetch": 120,
+    "GitPull": 120,
+    "Report": 30
+  },
+  "limits": {
+    "maxOutputBytes": 200000,
+    "maxReportBytes": 500000,
+    "maxManifestOperations": 32
+  },
+  "ports": [8501, 8502, 9222],
+  "protectedContainers": ["Hi.Events", "Redis", "PostgreSQL"],
+  "docker": {
+    "image": "h4ckf0r0day/obscura",
+    "tag": "0.2.7",
+    "indexDigest": "sha256:e70c2abc925f2194c9338762075432c69328032cae220d77393f1495e90c601a",
+    "amd64Digest": "sha256:b3900c1c37d26cc561ca84637721e57230229f43ec3e5ad298a5073a3d1b07a7",
+    "architecture": "amd64",
+    "os": "linux",
+    "runnerContainerPrefixes": ["phishguard-obscura-", "phishguard-devrunner-"],
+    "allowedImages": ["h4ckf0r0day/obscura"]
+  }
+}

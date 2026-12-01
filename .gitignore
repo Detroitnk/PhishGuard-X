@@ -1,0 +1,50 @@
+# PhishGuard X generated/local files
+.env
+.env.*
+!.env.example
+phishguard-ai-main/.venv/
+phishguard-ai-main/__pycache__/
+phishguard-ai-main/**/__pycache__/
+phishguard-ai-main/*.py[cod]
+phishguard-ai-main/data/urls.csv
+phishguard-ai-main/data/phishing_site_urls.csv
+phishguard-ai-main/data/feedback.jsonl
+phishguard-ai-main/data/feedback_reviews.jsonl
+phishguard-ai-main/data/curated_feedback.csv
+phishguard-ai-main/data/curated_feedback_manifest.json
+phishguard-ai-main/data/scan_history.sqlite3*
+phishguard-ai-main/data/.fingerprint.key
+phishguard-ai-main/artifacts_versions/
+phishguard-ai-main/artifacts_baseline/
+phishguard-ai-main/artifacts_baseline_phase5b/
+phishguard-ai-main/*.jsonl
+phishguard-ai-main/.test_tmp*/
+phishguard-ai-main/pip-*
+phishguard-ai-main/streamlit_run.log
+_cleanup_backup_*/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Upstream Rust build artifacts (if built locally)
+obscura-main/target/
+
+# Caches, local DBs, and OS/IDE files
+__pycache__/
+**/.pytest_cache/
+*.py[cod]
+*.sqlite3*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Development runner generated files
+tools/devrunner/logs/*
+!tools/devrunner/logs/.gitkeep
+tools/devrunner/reports/*
+!tools/devrunner/reports/.gitkeep
+tools/devrunner/requests/*.json
+!tools/devrunner/requests/task-manifest.example.json
+tools/devrunner/tests/.tmp/

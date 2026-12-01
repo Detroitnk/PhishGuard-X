@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pgx-bg: #F2F1FF;
+  --color-pgx-surface: #FFFFFF;
+  --color-pgx-surface-soft: #F8F8FF;
+  --color-pgx-navy: #071B50;
+  --color-pgx-muted: #51607E;
+  --color-pgx-blue: #1760E8;
+  --color-pgx-blue-hover: #124EC2;
+  --color-pgx-pill-bg: #DCE9FF;
+  --color-pgx-pill-text: #0B3C9E;
+  --color-pgx-border: #E8E7F2;
+  --color-pgx-border-strong: #D4D7EE;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F2F1FF;
+    color: #071B50;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [role="tab"]:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #1760E8;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dedicated semantic PDF print presentation (zero external dependencies) */
+.pgx-print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+    size: A4 portrait;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #071b50 !important;
+  }
+
+  .pgx-no-print {
+    display: none !important;
+  }
+
+  .pgx-print-only {
+    display: block !important;
+  }
+
+  .pgx-print-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

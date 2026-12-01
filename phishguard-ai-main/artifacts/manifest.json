@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-30T02:24:24.975063+00:00",
+  "model_file": "model.joblib",
+  "model_hash": "b3fd96c2b4a0176faa8b12f8c70983953e75eafdb0f0b3a7e173a5725ce49d56",
+  "metadata_file": "metadata.joblib",
+  "metadata_hash": "594140369f91724fbdfc2e9fdfdeb75560e1b86715f3e3b7cb5b63a539bae932",
+  "calibrator_file": "calibrator.joblib",
+  "calibrator_hash": "063a77369a58dce0581dfb0577cfb8a7aff126698d0fa2a335724f082ed722a3"
+}

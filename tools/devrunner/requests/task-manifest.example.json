@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "description": "Example task manifest. Generate a copy under tools/devrunner/requests/ and run it from ordinary PowerShell.",
+  "operations": [
+    { "action": "Diagnostics" },
+    { "action": "DockerCheck" },
+    { "action": "Test" }
+  ]
+}

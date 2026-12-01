@@ -1,0 +1,1305 @@
+{
+  "feature_names": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "count_dots",
+    "count_hyphens",
+    "count_at",
+    "count_question",
+    "count_percent",
+    "count_equals",
+    "count_slash",
+    "count_digits",
+    "count_subdomains",
+    "has_https",
+    "has_ip",
+    "has_port",
+    "has_punycode",
+    "has_suspicious_word",
+    "has_shortener",
+    "has_double_slash_path"
+  ],
+  "feature_importances": {
+    "url_length": 0.036178957350503804,
+    "hostname_length": 0.02610386906659252,
+    "path_length": 0.11617963470610743,
+    "count_dots": 0.053829969228702534,
+    "count_hyphens": 0.0514764786843591,
+    "count_at": 0.0011355738624979274,
+    "count_question": 0.01462846902834174,
+    "count_percent": 0.002901970706362302,
+    "count_equals": 0.014052489082621447,
+    "count_slash": 0.15855707176326478,
+    "count_digits": 0.18882881943179544,
+    "count_subdomains": 0.0571416191189597,
+    "has_https": 0.2571984686071291,
+    "has_ip": 0.003617726396149508,
+    "has_port": 0.0011767274844720417,
+    "has_punycode": 0.0001018594834338376,
+    "has_suspicious_word": 0.016185056396969037,
+    "has_shortener": 0.0,
+    "has_double_slash_path": 0.0007052396017376566
+  },
+  "metrics": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.833669624583252,
+      "precision": 0.8132344711807499,
+      "recall": 0.5683556989562709,
+      "f1": 0.6690934204278952,
+      "fpr": 0.05484686017131941,
+      "fnr": 0.4316443010437291,
+      "roc_auc": 0.8473097324606769,
+      "pr_auc": 0.7884627494320988,
+      "brier_score": 0.12434506606786946,
+      "log_loss": 0.4014794725533827,
+      "ece": 0.0426725680446335,
+      "confusion_matrix": [
+        [
+          92022,
+          5340
+        ],
+        [
+          17659,
+          23252
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest (Regularized)",
+      "accuracy": 0.8835709068292436,
+      "precision": 0.8190187204278955,
+      "recall": 0.7785192246584048,
+      "f1": 0.7982556172383113,
+      "fpr": 0.07228692919208726,
+      "fnr": 0.22148077534159516,
+      "roc_auc": 0.9245043142802692,
+      "pr_auc": 0.8893667837002398,
+      "brier_score": 0.08819280242979334,
+      "log_loss": 0.2950945440028272,
+      "ece": 0.04084753617151405,
+      "confusion_matrix": [
+        [
+          90324,
+          7038
+        ],
+        [
+          9061,
+          31850
+        ]
+      ]
+    },
+    {
+      "model": "HistGradientBoosting",
+      "accuracy": 0.8840988479312664,
+      "precision": 0.8156312625250501,
+      "recall": 0.7859255456967563,
+      "f1": 0.8005029129114176,
+      "fpr": 0.07464924713954109,
+      "fnr": 0.21407445430324362,
+      "roc_auc": 0.9272558699103203,
+      "pr_auc": 0.8920589739571223,
+      "brier_score": 0.08829310041581624,
+      "log_loss": 0.2976054214771056,
+      "ece": 0.046378910476635775,
+      "confusion_matrix": [
+        [
+          90094,
+          7268
+        ],
+        [
+          8758,
+          32153
+        ]
+      ]
+    },
+    {
+      "model": "Ensemble RF+HGB (Uncalibrated)",
+      "accuracy": 0.8852849073933451,
+      "precision": 0.8206395125572822,
+      "recall": 0.7835301019285766,
+      "f1": 0.8016555794528085,
+      "fpr": 0.07195825886896325,
+      "fnr": 0.21646989807142333,
+      "roc_auc": 0.9270446747899326,
+      "pr_auc": 0.8928572779265145,
+      "brier_score": 0.08653711755773615,
+      "log_loss": 0.28946902488538473,
+      "ece": 0.039656340277354485,
+      "confusion_matrix": [
+        [
+          90356,
+          7006
+        ],
+        [
+          8856,
+          32055
+        ]
+      ]
+    },
+    {
+      "model": "Ensemble RF+HGB (Platt Calibrated)",
+      "accuracy": 0.8844387552161304,
+      "precision": 0.8169751830756713,
+      "recall": 0.7853633497103468,
+      "f1": 0.8008574384027717,
+      "fpr": 0.07393028080770732,
+      "fnr": 0.21463665028965315,
+      "roc_auc": 0.9270446747899326,
+      "pr_auc": 0.8928572779265145,
+      "brier_score": 0.08773567686063952,
+      "log_loss": 0.29687954347408696,
+      "ece": 0.03161252563673457,
+      "confusion_matrix": [
+        [
+          90164,
+          7198
+        ],
+        [
+          8781,
+          32130
+        ]
+      ]
+    },
+    {
+      "model": "Ensemble RF+HGB (Isotonic Calibrated)",
+      "accuracy": 0.8887707650806738,
+      "precision": 0.8480329343766188,
+      "recall": 0.7603089633594877,
+      "f1": 0.8017785797138807,
+      "fpr": 0.05725026190916374,
+      "fnr": 0.23969103664051233,
+      "roc_auc": 0.9265744580251472,
+      "pr_auc": 0.882833952386283,
+      "brier_score": 0.08441412678149024,
+      "log_loss": 0.28239616428613823,
+      "ece": 0.020542306964337665,
+      "confusion_matrix": [
+        [
+          91788,
+          5574
+        ],
+        [
+          9806,
+          31105
+        ]
+      ]
+    }
+  ],
+  "split_evaluations": [
+    {
+      "split": "Primary Test (UCI 967)",
+      "samples": 47464,
+      "accuracy": 0.9307475139052755,
+      "precision": 0.9860104213864975,
+      "recall": 0.851337473715096,
+      "f1": 0.9137383545466474,
+      "fpr": 0.009143068665556172,
+      "fnr": 0.1486625262849039,
+      "roc_auc": 0.9762087897024586,
+      "pr_auc": 0.9778131837183909,
+      "brier_score": 0.05641434278533055,
+      "log_loss": 0.20893777575699846,
+      "ece": 0.0443655872039871,
+      "confusion_matrix": [
+        [
+          26768,
+          247
+        ],
+        [
+          3040,
+          17409
+        ]
+      ]
+    },
+    {
+      "split": "Secondary Test (Curated URLs)",
+      "samples": 90809,
+      "accuracy": 0.8602341177636578,
+      "precision": 0.6792635658914729,
+      "recall": 0.7194311406509628,
+      "f1": 0.6987705890729577,
+      "fpr": 0.09881018380314725,
+      "fnr": 0.28056885934903725,
+      "roc_auc": 0.8892342319099449,
+      "pr_auc": 0.7896891848038177,
+      "brier_score": 0.10410669515783985,
+      "log_loss": 0.342844900023811,
+      "ece": 0.06317307244313153,
+      "confusion_matrix": [
+        [
+          63396,
+          6951
+        ],
+        [
+          5741,
+          14721
+        ]
+      ]
+    },
+    {
+      "split": "Combined Unseen Test",
+      "samples": 138273,
+      "accuracy": 0.8844387552161304,
+      "precision": 0.8169751830756713,
+      "recall": 0.7853633497103468,
+      "f1": 0.8008574384027717,
+      "fpr": 0.07393028080770732,
+      "fnr": 0.21463665028965315,
+      "roc_auc": 0.9270446747899326,
+      "pr_auc": 0.8928572779265145,
+      "brier_score": 0.08773567686063952,
+      "log_loss": 0.29687954347408696,
+      "ece": 0.03161252563673457,
+      "confusion_matrix": [
+        [
+          90164,
+          7198
+        ],
+        [
+          8781,
+          32130
+        ]
+      ]
+    }
+  ],
+  "cv_results": [
+    {
+      "model": "Logistic Regression (Engineered)",
+      "folds": 5,
+      "roc_auc_mean": 0.858079388698437,
+      "roc_auc_std": 0.00944204023595506,
+      "pr_auc_mean": 0.7868853210989544,
+      "f1_mean": 0.6647225763748105,
+      "recall_mean": 0.6242079730910123,
+      "fpr_mean": 0.09561730388162354,
+      "brier_mean": 0.12413521882567422
+    },
+    {
+      "model": "Random Forest (Regularized)",
+      "folds": 5,
+      "roc_auc_mean": 0.9281530585633366,
+      "roc_auc_std": 0.01709245848751565,
+      "pr_auc_mean": 0.884322804286154,
+      "f1_mean": 0.782014962878107,
+      "recall_mean": 0.7974282650979122,
+      "fpr_mean": 0.09219645062418728,
+      "brier_mean": 0.09073267374546588
+    },
+    {
+      "model": "HistGradientBoosting",
+      "folds": 5,
+      "roc_auc_mean": 0.9301559753121238,
+      "roc_auc_std": 0.018252172330586975,
+      "pr_auc_mean": 0.8871848669755511,
+      "f1_mean": 0.7778439367622868,
+      "recall_mean": 0.8040895835052408,
+      "fpr_mean": 0.10118779881998556,
+      "brier_mean": 0.09080791667747581
+    }
+  ],
+  "calibration": {
+    "method": "platt_sigmoid",
+    "model_type": "LogisticRegression",
+    "weights": 6.277385973312354,
+    "intercept": -3.098275997970454,
+    "calibration_domains": 50927,
+    "calibration_rows": 138338,
+    "uncalibrated_brier": 0.08653711755773615,
+    "calibrated_brier": 0.08773567686063952,
+    "uncalibrated_log_loss": 0.28946902488538473,
+    "calibrated_log_loss": 0.29687954347408696,
+    "uncalibrated_ece": 0.039656340277354485,
+    "calibrated_ece": 0.03161252563673457,
+    "bins_uncalibrated": [
+      {
+        "range": "[0.0, 0.1]",
+        "count": 64311,
+        "prop": 0.46510164674231413,
+        "confidence": 0.028845028143516145,
+        "accuracy": 0.04433145185116077,
+        "abs_diff": 0.015486423707644623
+      },
+      {
+        "range": "[0.1, 0.2]",
+        "count": 14609,
+        "prop": 0.1056533090335785,
+        "confidence": 0.14348894386176142,
+        "accuracy": 0.1037031966595934,
+        "abs_diff": 0.039785747202168015
+      },
+      {
+        "range": "[0.2, 0.3]",
+        "count": 9537,
+        "prop": 0.0689722505478293,
+        "confidence": 0.24440004398552437,
+        "accuracy": 0.17709971689210444,
+        "abs_diff": 0.06730032709341993
+      },
+      {
+        "range": "[0.3, 0.4]",
+        "count": 5860,
+        "prop": 0.04237992955963926,
+        "confidence": 0.34765285024440884,
+        "accuracy": 0.23651877133105803,
+        "abs_diff": 0.11113407891335081
+      },
+      {
+        "range": "[0.4, 0.5]",
+        "count": 4895,
+        "prop": 0.03540098211509116,
+        "confidence": 0.44948827679524395,
+        "accuracy": 0.28907048008171604,
+        "abs_diff": 0.1604177967135279
+      },
+      {
+        "range": "[0.5, 0.6]",
+        "count": 3977,
+        "prop": 0.028761941955407058,
+        "confidence": 0.5504811007529443,
+        "accuracy": 0.414131254714609,
+        "abs_diff": 0.13634984603833533
+      },
+      {
+        "range": "[0.6, 0.7]",
+        "count": 3644,
+        "prop": 0.026353662681796158,
+        "confidence": 0.6493148063116748,
+        "accuracy": 0.5,
+        "abs_diff": 0.14931480631167482
+      },
+      {
+        "range": "[0.7, 0.8]",
+        "count": 3996,
+        "prop": 0.028899351283330803,
+        "confidence": 0.7498016574952138,
+        "accuracy": 0.6546546546546547,
+        "abs_diff": 0.0951470028405591
+      },
+      {
+        "range": "[0.8, 0.9]",
+        "count": 4687,
+        "prop": 0.03389671157782069,
+        "confidence": 0.851433659495774,
+        "accuracy": 0.7896308939620226,
+        "abs_diff": 0.061802765533751414
+      },
+      {
+        "range": "[0.9, 1.0]",
+        "count": 22757,
+        "prop": 0.16458021450319296,
+        "confidence": 0.9817043656499169,
+        "accuracy": 0.9785560486883157,
+        "abs_diff": 0.0031483169616012274
+      }
+    ],
+    "bins_platt": [
+      {
+        "range": "[0.0, 0.1]",
+        "count": 71872,
+        "prop": 0.5197833271860739,
+        "confidence": 0.055654778229722916,
+        "accuracy": 0.0493933659839715,
+        "abs_diff": 0.006261412245751413
+      },
+      {
+        "range": "[0.1, 0.2]",
+        "count": 14652,
+        "prop": 0.10596428803887961,
+        "confidence": 0.1410364284337987,
+        "accuracy": 0.14086814086814087,
+        "abs_diff": 0.00016828756565784309
+      },
+      {
+        "range": "[0.2, 0.3]",
+        "count": 5578,
+        "prop": 0.04034048585045526,
+        "confidence": 0.24561464712372097,
+        "accuracy": 0.22086769451416277,
+        "abs_diff": 0.024746952609558198
+      },
+      {
+        "range": "[0.3, 0.4]",
+        "count": 3649,
+        "prop": 0.026389823031249773,
+        "confidence": 0.3471373140246915,
+        "accuracy": 0.2724033981912853,
+        "abs_diff": 0.07473391583340622
+      },
+      {
+        "range": "[0.4, 0.5]",
+        "count": 3194,
+        "prop": 0.023099231230970615,
+        "confidence": 0.4501431985140458,
+        "accuracy": 0.2946149029430182,
+        "abs_diff": 0.1555282955710276
+      },
+      {
+        "range": "[0.5, 0.6]",
+        "count": 2606,
+        "prop": 0.018846774135225244,
+        "confidence": 0.5516406759683954,
+        "accuracy": 0.38756715272448194,
+        "abs_diff": 0.16407352324391344
+      },
+      {
+        "range": "[0.6, 0.7]",
+        "count": 2841,
+        "prop": 0.02054631055954525,
+        "confidence": 0.6531527550053193,
+        "accuracy": 0.4244984160506864,
+        "abs_diff": 0.22865433895463294
+      },
+      {
+        "range": "[0.7, 0.8]",
+        "count": 3047,
+        "prop": 0.022036116957034273,
+        "confidence": 0.7553373465278077,
+        "accuracy": 0.5582540203478832,
+        "abs_diff": 0.19708332617992452
+      },
+      {
+        "range": "[0.8, 0.9]",
+        "count": 5379,
+        "prop": 0.038901303942201294,
+        "confidence": 0.856730925927593,
+        "accuracy": 0.6776352481873954,
+        "abs_diff": 0.17909567774019763
+      },
+      {
+        "range": "[0.9, 1.0]",
+        "count": 25455,
+        "prop": 0.18409233906836475,
+        "confidence": 0.9506139569253602,
+        "accuracy": 0.9651541936751129,
+        "abs_diff": 0.014540236749752689
+      }
+    ],
+    "bins_isotonic": [
+      {
+        "range": "[0.0, 0.1]",
+        "count": 68224,
+        "prop": 0.49340073622471486,
+        "confidence": 0.0500751065454964,
+        "accuracy": 0.047329385553470917,
+        "abs_diff": 0.0027457209920254827
+      },
+      {
+        "range": "[0.1, 0.2]",
+        "count": 17717,
+        "prop": 0.1281305822539469,
+        "confidence": 0.16931614690027652,
+        "accuracy": 0.1271095557938703,
+        "abs_diff": 0.04220659110640623
+      },
+      {
+        "range": "[0.2, 0.3]",
+        "count": 8829,
+        "prop": 0.0638519450651971,
+        "confidence": 0.26202050455195186,
+        "accuracy": 0.23388832257333786,
+        "abs_diff": 0.028132181978614
+      },
+      {
+        "range": "[0.3, 0.4]",
+        "count": 4382,
+        "prop": 0.031690930261150045,
+        "confidence": 0.3445884439858265,
+        "accuracy": 0.2952989502510269,
+        "abs_diff": 0.04928949373479957
+      },
+      {
+        "range": "[0.4, 0.5]",
+        "count": 2442,
+        "prop": 0.017660714673146602,
+        "confidence": 0.47877070677774985,
+        "accuracy": 0.3955773955773956,
+        "abs_diff": 0.08319331120035428
+      },
+      {
+        "range": "[0.5, 0.6]",
+        "count": 5436,
+        "prop": 0.039313531925972534,
+        "confidence": 0.5733636410563724,
+        "accuracy": 0.48270787343635024,
+        "abs_diff": 0.09065576762002214
+      },
+      {
+        "range": "[0.6, 0.7]",
+        "count": 198,
+        "prop": 0.0014319498383632378,
+        "confidence": 0.6307009703141977,
+        "accuracy": 0.696969696969697,
+        "abs_diff": 0.06626872665549932
+      },
+      {
+        "range": "[0.7, 0.8]",
+        "count": 4062,
+        "prop": 0.02937666789611855,
+        "confidence": 0.7777109110492197,
+        "accuracy": 0.6669128508124077,
+        "abs_diff": 0.11079806023681205
+      },
+      {
+        "range": "[0.8, 0.9]",
+        "count": 4852,
+        "prop": 0.035090003109790054,
+        "confidence": 0.8440033709682059,
+        "accuracy": 0.807914262159934,
+        "abs_diff": 0.036089108808271875
+      },
+      {
+        "range": "[0.9, 1.0]",
+        "count": 22131,
+        "prop": 0.1600529387516001,
+        "confidence": 0.9859804106376341,
+        "accuracy": 0.9811576521621255,
+        "abs_diff": 0.004822758475508615
+      }
+    ],
+    "threshold_sweep_uncalibrated": [
+      {
+        "threshold": 0.1,
+        "flagged_count": 73962,
+        "flagged_pct": 0.5348983532576859,
+        "precision": 0.514588572510208,
+        "recall": 0.9303121409889761,
+        "f1": 0.662644833860002,
+        "fpr": 0.36874756064994557,
+        "fnr": 0.06968785901102394,
+        "tp": 38060,
+        "fp": 35902,
+        "tn": 61460,
+        "fn": 2851
+      },
+      {
+        "threshold": 0.2,
+        "flagged_count": 59353,
+        "flagged_pct": 0.42924504422410736,
+        "precision": 0.6157228783717756,
+        "recall": 0.8932805357972183,
+        "f1": 0.7289755046676774,
+        "fpr": 0.23425977280663915,
+        "fnr": 0.10671946420278165,
+        "tp": 36545,
+        "fp": 22808,
+        "tn": 74554,
+        "fn": 4366
+      },
+      {
+        "threshold": 0.3,
+        "flagged_count": 49816,
+        "flagged_pct": 0.36027279367627807,
+        "precision": 0.6996948771479042,
+        "recall": 0.8519957957517538,
+        "f1": 0.7683710472075568,
+        "fpr": 0.15365337606047533,
+        "fnr": 0.1480042042482462,
+        "tp": 34856,
+        "fp": 14960,
+        "tn": 82402,
+        "fn": 6055
+      },
+      {
+        "threshold": 0.4,
+        "flagged_count": 43956,
+        "flagged_pct": 0.3178928641166388,
+        "precision": 0.7614432614432615,
+        "recall": 0.8181173767446408,
+        "f1": 0.7887635948012773,
+        "fpr": 0.10770115650869949,
+        "fnr": 0.1818826232553592,
+        "tp": 33470,
+        "fp": 10486,
+        "tn": 86876,
+        "fn": 7441
+      },
+      {
+        "threshold": 0.5,
+        "flagged_count": 39061,
+        "flagged_pct": 0.2824918820015477,
+        "precision": 0.8206395125572822,
+        "recall": 0.7835301019285766,
+        "f1": 0.8016555794528085,
+        "fpr": 0.07195825886896325,
+        "fnr": 0.21646989807142333,
+        "tp": 32055,
+        "fp": 7006,
+        "tn": 90356,
+        "fn": 8856
+      },
+      {
+        "threshold": 0.6,
+        "flagged_count": 35084,
+        "flagged_pct": 0.2537299400461406,
+        "precision": 0.8667198723064645,
+        "recall": 0.7432719806409034,
+        "f1": 0.8002631752088953,
+        "fpr": 0.04802695096649617,
+        "fnr": 0.25672801935909656,
+        "tp": 30408,
+        "fp": 4676,
+        "tn": 92686,
+        "fn": 10503
+      },
+      {
+        "threshold": 0.7,
+        "flagged_count": 31440,
+        "flagged_pct": 0.22737627736434446,
+        "precision": 0.9092239185750636,
+        "recall": 0.6987362811957665,
+        "f1": 0.790203314397866,
+        "fpr": 0.02931328444362277,
+        "fnr": 0.3012637188042336,
+        "tp": 28586,
+        "fp": 2854,
+        "tn": 94508,
+        "fn": 12325
+      },
+      {
+        "threshold": 0.8,
+        "flagged_count": 27444,
+        "flagged_pct": 0.19847692608101364,
+        "precision": 0.9462906281883108,
+        "recall": 0.6347925985676224,
+        "f1": 0.7598566308243727,
+        "fpr": 0.015139376758899776,
+        "fnr": 0.3652074014323776,
+        "tp": 25970,
+        "fp": 1474,
+        "tn": 95888,
+        "fn": 14941
+      },
+      {
+        "threshold": 0.9,
+        "flagged_count": 22757,
+        "flagged_pct": 0.16458021450319296,
+        "precision": 0.9785560486883157,
+        "recall": 0.544327931363203,
+        "f1": 0.6995350882704027,
+        "fpr": 0.005012222427641174,
+        "fnr": 0.45567206863679693,
+        "tp": 22269,
+        "fp": 488,
+        "tn": 96874,
+        "fn": 18642
+      }
+    ],
+    "threshold_sweep_platt": [
+      {
+        "threshold": 0.1,
+        "flagged_count": 66401,
+        "flagged_pct": 0.48021667281392605,
+        "precision": 0.5626571888977575,
+        "recall": 0.913226271662878,
+        "f1": 0.6963060981064559,
+        "fpr": 0.29826831823504035,
+        "fnr": 0.08677372833712205,
+        "tp": 37361,
+        "fp": 29040,
+        "tn": 68322,
+        "fn": 3550
+      },
+      {
+        "threshold": 0.2,
+        "flagged_count": 51749,
+        "flagged_pct": 0.37425238477504646,
+        "precision": 0.6820808131558098,
+        "recall": 0.8627752927085625,
+        "f1": 0.7618605655083099,
+        "fpr": 0.16897762987613238,
+        "fnr": 0.13722470729143751,
+        "tp": 35297,
+        "fp": 16452,
+        "tn": 80910,
+        "fn": 5614
+      },
+      {
+        "threshold": 0.3,
+        "flagged_count": 46171,
+        "flagged_pct": 0.3339118989245912,
+        "precision": 0.7378007840419311,
+        "recall": 0.8326611424800175,
+        "f1": 0.7823660457959165,
+        "fpr": 0.12434009161685257,
+        "fnr": 0.1673388575199824,
+        "tp": 34065,
+        "fp": 12106,
+        "tn": 85256,
+        "fn": 6846
+      },
+      {
+        "threshold": 0.4,
+        "flagged_count": 42522,
+        "flagged_pct": 0.3075220758933414,
+        "precision": 0.7777385823808852,
+        "recall": 0.8083644985456234,
+        "f1": 0.792755863986672,
+        "fpr": 0.09707072574515725,
+        "fnr": 0.19163550145437658,
+        "tp": 33071,
+        "fp": 9451,
+        "tn": 87911,
+        "fn": 7840
+      },
+      {
+        "threshold": 0.5,
+        "flagged_count": 39328,
+        "flagged_pct": 0.28442284466237083,
+        "precision": 0.8169751830756713,
+        "recall": 0.7853633497103468,
+        "f1": 0.8008574384027717,
+        "fpr": 0.07393028080770732,
+        "fnr": 0.21463665028965315,
+        "tp": 32130,
+        "fp": 7198,
+        "tn": 90164,
+        "fn": 8781
+      },
+      {
+        "threshold": 0.6,
+        "flagged_count": 36722,
+        "flagged_pct": 0.26557607052714555,
+        "precision": 0.8474483960568596,
+        "recall": 0.7606756129158417,
+        "f1": 0.801720917650999,
+        "fpr": 0.05753784844189725,
+        "fnr": 0.2393243870841583,
+        "tp": 31120,
+        "fp": 5602,
+        "tn": 91760,
+        "fn": 9791
+      },
+      {
+        "threshold": 0.7,
+        "flagged_count": 33881,
+        "flagged_pct": 0.24502975996760032,
+        "precision": 0.8829137274578672,
+        "recall": 0.7311969885849772,
+        "f1": 0.7999251256818911,
+        "fpr": 0.04074484911977979,
+        "fnr": 0.26880301141502283,
+        "tp": 29914,
+        "fp": 3967,
+        "tn": 93395,
+        "fn": 10997
+      },
+      {
+        "threshold": 0.8,
+        "flagged_count": 30834,
+        "flagged_pct": 0.22299364301056607,
+        "precision": 0.9149964325095674,
+        "recall": 0.6896189288944293,
+        "f1": 0.7864798940692731,
+        "fpr": 0.02692015365337606,
+        "fnr": 0.3103810711055706,
+        "tp": 28213,
+        "fp": 2621,
+        "tn": 94741,
+        "fn": 12698
+      },
+      {
+        "threshold": 0.9,
+        "flagged_count": 25455,
+        "flagged_pct": 0.18409233906836475,
+        "precision": 0.9651541936751129,
+        "recall": 0.6005230867003984,
+        "f1": 0.740379109785131,
+        "fpr": 0.009110330519093691,
+        "fnr": 0.39947691329960155,
+        "tp": 24568,
+        "fp": 887,
+        "tn": 96475,
+        "fn": 16343
+      }
+    ]
+  },
+  "label_0": "legitimate",
+  "label_1": "phishing",
+  "benchmark": [
+    {
+      "category": "Legitimate Apex",
+      "url": "https://github.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.031338916264014624,
+      "prob_platt": 0.05207701768140904,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://amazon.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.031338916264014624,
+      "prob_platt": 0.05207701768140904,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://google.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.031338916264014624,
+      "prob_platt": 0.05207701768140904,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://microsoft.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.0169502563130895,
+      "prob_platt": 0.04779439104777304,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://apple.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.014160568370545423,
+      "prob_platt": 0.04700370243893716,
+      "prob_isotonic": 0.05458422682784625
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://wikipedia.org",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.0169502563130895,
+      "prob_platt": 0.04779439104777304,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://nytimes.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.03062073920392399,
+      "prob_platt": 0.05185491557723793,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://mit.edu",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.00426859840671743,
+      "prob_platt": 0.044299111810487984,
+      "prob_isotonic": 0.006371053018134228
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://nasa.gov",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.005851835387008109,
+      "prob_platt": 0.04472178974169872,
+      "prob_isotonic": 0.006371053018134228
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://python.org",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.031338916264014624,
+      "prob_platt": 0.05207701768140904,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://cloudflare.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.018612643326456176,
+      "prob_platt": 0.048271556453849535,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Apex",
+      "url": "https://stackoverflow.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.015922290790477772,
+      "prob_platt": 0.04750157282693092,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate WWW",
+      "url": "https://www.google.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.01253800787171713,
+      "prob_platt": 0.04654955165884012,
+      "prob_isotonic": 0.03861938902981565
+    },
+    {
+      "category": "Legitimate WWW",
+      "url": "https://www.github.com",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.012538007871717128,
+      "prob_platt": 0.04654955165884012,
+      "prob_isotonic": 0.03861938902981565
+    },
+    {
+      "category": "Legitimate WWW Trailing Slash",
+      "url": "https://www.instagram.com/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.013834904778443426,
+      "prob_platt": 0.0469122133775397,
+      "prob_isotonic": 0.05458422682784625
+    },
+    {
+      "category": "Legitimate Apex Trailing Slash",
+      "url": "https://instagram.com/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.0169502563130895,
+      "prob_platt": 0.04779439104777304,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Deep Path",
+      "url": "https://github.com/torvalds/linux",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.020543045329665534,
+      "prob_platt": 0.04883132624088182,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Deep Path",
+      "url": "https://amazon.com/dp/B08N5WRWNW",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.006990821923719815,
+      "prob_platt": 0.04502824044647963,
+      "prob_isotonic": 0.006371053018134228
+    },
+    {
+      "category": "Legitimate Subdomain+Path",
+      "url": "https://en.wikipedia.org/wiki/Phishing",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.019809959374718,
+      "prob_platt": 0.048618027510476246,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Subdomain",
+      "url": "https://api.github.com/repos",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.07717438199064855,
+      "prob_platt": 0.06825410111569287,
+      "prob_isotonic": 0.07015838214477009
+    },
+    {
+      "category": "Legitimate Subdomain+Path",
+      "url": "https://docs.python.org/3/library/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.42514305255096846,
+      "prob_platt": 0.3942483690290071,
+      "prob_isotonic": 0.32787984231012757
+    },
+    {
+      "category": "Phishing Apex HTTP",
+      "url": "http://prestamoescolar2023.com/",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9851962994525593,
+      "prob_platt": 0.9563191302779895,
+      "prob_isotonic": 0.9902632609715466
+    },
+    {
+      "category": "Phishing Subdomain HTTP",
+      "url": "http://www.windowofficeupdate.com",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9964444069745153,
+      "prob_platt": 0.9591754403105492,
+      "prob_isotonic": 0.9993731611607033
+    },
+    {
+      "category": "Phishing Apex Suspicious Words",
+      "url": "http://bank-login-verify.com/account",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9928563288359068,
+      "prob_platt": 0.9582842781289714,
+      "prob_isotonic": 0.9949727634848732
+    },
+    {
+      "category": "Phishing Apex Suspicious Words",
+      "url": "http://paypal-security-update.com/login",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9854824426838276,
+      "prob_platt": 0.9563941025181653,
+      "prob_isotonic": 0.9902632609715466
+    },
+    {
+      "category": "Phishing Apex HTTPS Suspicious",
+      "url": "https://secure-chase-banking.com/verify-password",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.8027261097669838,
+      "prob_platt": 0.8744340352160092,
+      "prob_isotonic": 0.7929150521098572
+    },
+    {
+      "category": "Phishing Apex HTTPS Suspicious",
+      "url": "https://netflix-billing-update.com/signin",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9467232754508896,
+      "prob_platt": 0.9450425867961959,
+      "prob_isotonic": 0.9562553316686444
+    },
+    {
+      "category": "Phishing Apex Suspicious Words",
+      "url": "http://update-wallet-crypto.com/",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9964126259821007,
+      "prob_platt": 0.9591676275299005,
+      "prob_isotonic": 0.9993731611607033
+    },
+    {
+      "category": "Phishing IP Host",
+      "url": "http://192.168.1.50/admin",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9999994679112839,
+      "prob_platt": 0.9600404081339229,
+      "prob_isotonic": 1.0
+    },
+    {
+      "category": "Phishing IP Deep Path",
+      "url": "http://192.168.10.5/secure-login/verify?acc=1",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9855319836473424,
+      "prob_platt": 0.956407070242223,
+      "prob_isotonic": 0.9902632609715466
+    },
+    {
+      "category": "Phishing Shortener",
+      "url": "http://bit.ly/3xY8z9a",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9999997326608268,
+      "prob_platt": 0.9600404718903949,
+      "prob_isotonic": 1.0
+    },
+    {
+      "category": "Phishing Cloud Host",
+      "url": "https://celni-f7j.firebaseapp.com/",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9669804078950951,
+      "prob_platt": 0.9512853030610722,
+      "prob_isotonic": 0.9687917360494268
+    },
+    {
+      "category": "Phishing Cloud Host",
+      "url": "https://dev-ban-itaupyseguridad.pantheonsite.io/",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.7967358645865765,
+      "prob_platt": 0.8702467862009041,
+      "prob_isotonic": 0.7779383486578577
+    },
+    {
+      "category": "Legitimate Docs File",
+      "url": "https://docs.python.org/3/library/urllib.parse.html",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.4857115148298344,
+      "prob_platt": 0.48768315534581536,
+      "prob_isotonic": 0.3630836340544204
+    },
+    {
+      "category": "Legitimate Docs Hyphen Path",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.003055809907909747,
+      "prob_platt": 0.0439779124118404,
+      "prob_isotonic": 0.0030315511012921066
+    },
+    {
+      "category": "Legitimate Numeric ID Path",
+      "url": "https://stackoverflow.com/questions/1234567/python-dict",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.11525253647428757,
+      "prob_platt": 0.0851152919314271,
+      "prob_isotonic": 0.09035559328251007
+    },
+    {
+      "category": "Legitimate Hyphen Path",
+      "url": "https://huggingface.co/datasets/phishing-urls",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.025335315616785738,
+      "prob_platt": 0.05024769980524982,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Hyphen Domain Path",
+      "url": "https://pypi.org/project/scikit-learn/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.0029044905436261433,
+      "prob_platt": 0.04393799266657991,
+      "prob_isotonic": 0.0030315511012921066
+    },
+    {
+      "category": "Legitimate Numeric Dot Path",
+      "url": "https://arxiv.org/abs/2301.00001",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.17244141273526165,
+      "prob_platt": 0.11755452927859356,
+      "prob_isotonic": 0.17373552897755898
+    },
+    {
+      "category": "Legitimate Query ID",
+      "url": "https://news.ycombinator.com/item?id=12345",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.043458761734887066,
+      "prob_platt": 0.05596331833874481,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Legitimate Auth Portal",
+      "url": "https://login.microsoftonline.com/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.08796299234785968,
+      "prob_platt": 0.07268903977892857,
+      "prob_isotonic": 0.07015838214477009
+    },
+    {
+      "category": "Legitimate Account Portal",
+      "url": "https://myaccount.google.com/",
+      "expected": 0,
+      "prediction": 0,
+      "prob_uncalibrated": 0.018924543107172995,
+      "prob_platt": 0.04836158544725541,
+      "prob_isotonic": 0.059700042128909545
+    },
+    {
+      "category": "Phishing HTTPS Cloud Pages",
+      "url": "https://verify-apple-support-id9928.pages.dev/login",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9856621772322821,
+      "prob_platt": 0.9564411318594143,
+      "prob_isotonic": 0.9902632609715466
+    },
+    {
+      "category": "Phishing HTTPS Workers",
+      "url": "https://microsft-365-auth.workers.dev/office/verify?id=881",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.8615208021561492,
+      "prob_platt": 0.9096872819218572,
+      "prob_isotonic": 0.8429595673032412
+    },
+    {
+      "category": "Phishing Brand Subdomain Spoof",
+      "url": "http://secure-login.paypal.com.evil-domain.xyz/auth",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.99300465053462,
+      "prob_platt": 0.9583214823611665,
+      "prob_isotonic": 0.9975797144426289
+    },
+    {
+      "category": "Phishing Punycode",
+      "url": "https://xn--pypal-4ve.com/login",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9542516129511358,
+      "prob_platt": 0.9474460478671278,
+      "prob_isotonic": 0.9562553316686444
+    },
+    {
+      "category": "Phishing HTTPS Subdomain Query",
+      "url": "https://login.verify-account-2026.com/index.php?email=victim",
+      "expected": 1,
+      "prediction": 1,
+      "prob_uncalibrated": 0.9184449061754905,
+      "prob_platt": 0.9350606218981067,
+      "prob_isotonic": 0.9230184321314775
+    }
+  ],
+  "dataset": {
+    "name": "PhiUSIIL Phishing URL Dataset + Curated Secondary URLs",
+    "source": "UCI 967 + phishing_site_urls.csv (curated)",
+    "path": "C:\\Users\\gurja\\Desktop\\Machine\\PhishGuard-X\\phishguard-ai-main\\data\\urls.csv",
+    "sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "rows_read": 235795,
+    "rows_complete": 235795,
+    "rows_used": 235370,
+    "duplicates_removed": 425,
+    "label_counts": {
+      "legitimate": 134850,
+      "phishing": 100520
+    },
+    "raw_uci_layout": true,
+    "label_convention": "raw UCI: 1 = legitimate, 0 = phishing (converted)",
+    "urls_skipped_unparseable": 8,
+    "secondary": {
+      "path": "C:\\Users\\gurja\\Desktop\\Machine\\PhishGuard-X\\phishguard-ai-main\\data\\phishing_site_urls.csv",
+      "sha256": "b1a7c26b354632c80817e10af154c4e5007f9480fb43a8ac2730491500fa2780",
+      "rows_read": 549346,
+      "malformed_removed": 13479,
+      "conflicting_urls_removed": 3,
+      "duplicates_removed": 40812,
+      "rows_used": 495052,
+      "label_counts": {
+        "legitimate": 392168,
+        "phishing": 102884
+      },
+      "schemeless_fraction": 0.9998060809773519
+    }
+  },
+  "training": {
+    "run_at_utc": "2026-11-30T02:24:24+00:00",
+    "random_seed": 42,
+    "test_size": 0.2,
+    "calib_size": 0.2,
+    "splitter": "GroupShuffleSplit 3-way registrable-domain separation",
+    "rows_train": 453734,
+    "rows_train_augmented": 609026,
+    "rows_calib": 138338,
+    "rows_test": 138273,
+    "domains_train": 203706,
+    "domains_calib": 50927,
+    "domains_test": 63659,
+    "domain_overlap": 0,
+    "debiasing": {
+      "synthetic_samples_added": 155292,
+      "apex_fraction": 0.5,
+      "subdomain_fraction": 0.25,
+      "path_fraction": 0.3,
+      "debiasing_applied": true
+    },
+    "model_saved": "Soft-Voting Ensemble (RF + HistGradientBoosting)",
+    "calibrator_saved": "Platt Sigmoid (Logistic Regression)",
+    "elapsed_seconds": 917.28,
+    "python": "3.11.0",
+    "scikit_learn": "1.9.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.4"
+  }
+}
